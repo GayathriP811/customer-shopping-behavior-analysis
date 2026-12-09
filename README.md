@@ -69,9 +69,10 @@ Customer Segmentation: Classified customers into New, Returning, and Loyal segme
 ![Customer Shopping Behavior Dashboard](images/dashboard_overview.png)
 
 
-## Project Files
-- [Project Report](report/Customer_Shopping_Behavior_Analysis.docx)
-- [SQL Queries](sql/business_queries.sql)
-- [Python Notebook](notebooks/customer_shopping_analysis.ipynb)
-- [Power BI Dashboard](powerbi/Customer_Shopping_Behavior.pbix)
-
+## Repository Structure
+- `data/` – dataset
+- `notebooks/` – Python cleaning and EDA
+- `sql/` – MySQL business queries
+- `power bi/` – dashboard and DAX measures
+- `images/` – dashboard screenshots
+- `report/` – full project report
